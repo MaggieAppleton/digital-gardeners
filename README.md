@@ -43,6 +43,7 @@ See the [Theory, Philosophy, and Navel-gazing](https://github.com/MaggieAppleton
 - [Innos Notes](https://innos.io/) – Features include parallel pages, content blocks, and knowledge graph visualisations.
 - [Trilium Notes](https://github.com/zadam/trilium) - A hierarchical note taking application with focus on building large personal knowledge bases.
 - [Quartz](https://quartz.jzhao.xyz/) - Publish your Obsidian or Roam digital garden to the web for free. Includes full-text search, graph visualization, and backlinks.
+- [Sliding Garden](https://github.com/muddassirhq/sliding-garden-blogger-theme) - free Blogger theme that turns a Blogspot blog into a digital garden: sliding panes, wiki links, backlinks and a garden map. [Demo](https://slidinggarden.blogspot.com)
 
 #### Building a Private Garden
 
